@@ -1,4 +1,4 @@
-MediaPortalIptvChannels is x64 IPTV plugin for MediaPortal TV Server application.
+MediaPortal-Iptv-Channels is x64 IPTV plugin for MediaPortal TV Server application.
 
 Main features:
 - http server
